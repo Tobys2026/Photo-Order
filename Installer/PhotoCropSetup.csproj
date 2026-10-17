@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon>..\Assets\AppIcon.ico</ApplicationIcon>
+    <AssemblyName>PhotoCropSetup</AssemblyName>
+    <RootNamespace>PhotoCropSetup</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="..\app-payload.zip" Link="Resources\app-payload.zip" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,74 @@
+## .NET / Visual Studio
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+artifacts/
+
+# Build and crash logs
+[Ll]og/
+[Ll]ogs/
+*.log
+*.binlog
+crash.log
+
+# Test results
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+*.coveragexml
+
+# NuGet
+*.nupkg
+*.snupkg
+*.nuget.props
+*.nuget.targets
+project.lock.json
+
+# MSIX packaging output
+AppPackages/
+BundleArtifacts/
+*.msix
+*.msixupload
+*.appx
+*.appxbundle
+*.appxupload
+
+# Publish output
+publish/
+*.pubxml
+PublishScripts/
+
+# Code analysis and tooling
+_ReSharper*/
+*.DotSettings.user
+*.dotCover
+.idea/
+
+# OS and temp files
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+
+# Generated files
+Generated\ Files/
+*_wpftmp.csproj
+
+# Build artifacts & temp
+publish-release/
+publish-full/
+publish-app/
+app-payload.zip
+PhotoCropSetup.exe
+.dotnet_temp/
+Installer/bin/
+Installer/obj/
+Installer/dist/
+
